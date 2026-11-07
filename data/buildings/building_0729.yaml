@@ -1,0 +1,25 @@
+name: building_0729
+seed: 729
+floor_plan:
+  width: 404
+  height: 226
+  num_floors: 3
+  min_room_size: 34
+  max_room_size: 50
+  building_shape: composite
+  shape_ratio: 0.29165056632654945
+  composite_coverage: 0.8052991652298751
+  composite_style: architectural
+ahu:
+  num_ahus: 3
+simulation:
+  start_timestamp: 2023-07-10 06:00
+  num_days_in_episode: 364
+  occupants_per_zone: 2
+materials:
+  exterior_cv_conductivity: 0.5452
+  exterior_cv_density: 779.9649
+  interior_mass_cv_density: 33.3583
+  interior_wall_cv_conductivity: 0.4623
+  interior_wall_cv_density: 265.5144
+  exterior_cv_heat_capacity: 844.1427

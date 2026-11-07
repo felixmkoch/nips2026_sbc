@@ -1,0 +1,7 @@
+starter-kit/
+data/excitation/
+work/
+results/
+*.zip
+__pycache__/
+*.pyc
