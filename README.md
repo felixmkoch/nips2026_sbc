@@ -1,6 +1,6 @@
 ## GM-MPC for the Smart Buildings Challenge
 
-Code for *"Data-Efficient Control for Office Buildings with Generalized Model-based MPC"*.
+Code for the paper *"Data-Efficient Control for Office Buildings with Generalized Model-based MPC"*, which is part of the NeurIPS 2026 Smart Buildings Competition track.
 
 The repository contains the pretrained models, the controller with the four guardrail levels L0-L3, and the scripts to reproduce the development results. The data and training scripts are included for completeness; the pretrained weights are enough to reproduce all controller results.
 
