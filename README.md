@@ -60,3 +60,15 @@ python fit_energy.py
 
 All levels share the same GM and MPC settings: 1 h horizon, 15 min move blocking, re-planning every 10 min, 8 Adam steps (lr 0.3), cooling term of the energy proxy x0.5.
 
+## Citation
+Please cite us with
+```
+@inproceedings{
+  koch2026dataefficient,
+  title={Data-Efficient Control for Office Buildings with Generalized Model-based {MPC}},
+  author={Felix Koch and Fabian Raisch and Benjamin Sch{\"a}fer and Benjamin Tischler},
+  booktitle={The Smart Buildings Challenge [Neurips 2026 Competition]},
+  year={2026},
+  url={https://openreview.net/forum?id=xnZYhk5UUx}
+}
+```
